@@ -1,0 +1,5 @@
+# Pipecat AI Framework with local audio, Groq, Cartesia, and Speechmatics
+pipecat-ai[local,groq,cartesia,speechmatics,silero]
+
+# Environment variables
+python-dotenv>=1.2.0
